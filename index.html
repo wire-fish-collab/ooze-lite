@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#e9e6e0">
+<title>ウーズチューブ</title>
+<link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+<canvas id="view"></canvas>
+<pre id="hud" hidden></pre>
+<div id="error" hidden></div>
+<div id="toast" hidden></div>
+<nav id="bar">
+  <button id="flip" class="main">ひっくり返す</button>
+  <button id="sensor">傾き</button>
+  <button id="pause">一時停止</button>
+  <button id="settings">設定</button>
+</nav>
+<section id="panel" hidden>
+  <header><b>設定</b><button id="close">閉じる</button></header>
+  <div class="row"><span>液の色</span><div id="looks" class="chips"></div></div>
+  <label class="row"><span>粘り <i id="viscV"></i></span><input id="visc" type="range" min="0.4" max="2.5" step="0.1"></label>
+  <label class="row"><span>時間の速さ <i id="speedV"></i></span><input id="speed" type="range" min="0.25" max="1.5" step="0.05"></label>
+  <label class="row check"><input id="auto" type="checkbox"> 負荷を自動で調整する</label>
+  <label class="row"><span>描画の解像度</span><select id="renderSel"></select></label>
+  <label class="row"><span>物理の解像度</span><select id="simSel"></select></label>
+  <label class="row check"><input id="hudChk" type="checkbox"> FPS と負荷を表示</label>
+  <button id="reset" class="wide">液を元に戻す</button>
+  <p class="hint">チューブをなぞると回せます。ダブルタップかスペースキーでひっくり返ります。</p>
+</section>
+<script type="module" src="main.js"></script>
+</body>
+</html>
